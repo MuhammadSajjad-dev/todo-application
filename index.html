@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="app-header">
+    <h1>My Daily Tasks</h1>
+    <p class="subtitle">Organize and track your daily tasks</p>
+  </header>
+
+  <!-- ===== Main ===== -->
+  <main class="container">
+
+    <!-- Add Task Form -->
+    <section class="task-form-section" aria-labelledby="form-heading">
+      <h2 id="form-heading">Add a New Task</h2>
+
+      <form class="task-form" action="#" method="post">
+        <div class="form-group">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" name="title"
+                 placeholder="e.g. Complete MERN Exercise 1" required>
+        </div>
+
+        <div class="form-group">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date" name="dueDate" required>
+        </div>
+
+        <div class="form-group">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Filters -->
+    <section class="filter-section" aria-labelledby="filter-heading">
+      <h2 id="filter-heading" class="visually-hidden">Filter Tasks</h2>
+
+      <div class="filters" role="group" aria-label="Task filters">
+        <button type="button" class="btn btn-filter active">All</button>
+        <button type="button" class="btn btn-filter">Active</button>
+        <button type="button" class="btn btn-filter">Completed</button>
+      </div>
+    </section>
+
+    <!-- Task List -->
+    <section class="task-list-section" aria-labelledby="list-heading">
+      <h2 id="list-heading">Tasks</h2>
+
+      <ul class="task-list">
+
+        <li class="task-item">
+          <input type="checkbox" id="task-1" class="task-checkbox">
+          <label for="task-1" class="task-title">Complete MERN Exercise 1</label>
+          <span class="badge badge-high">High</span>
+          <span class="task-date">Due: 2027-01-02</span>
+          <div class="task-actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item completed">
+          <input type="checkbox" id="task-2" class="task-checkbox" checked>
+          <label for="task-2" class="task-title">Buy groceries</label>
+          <span class="badge badge-medium">Medium</span>
+          <span class="task-date">Due: 2026-12-28</span>
+          <div class="task-actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item">
+          <input type="checkbox" id="task-3" class="task-checkbox">
+          <label for="task-3" class="task-title">Morning workout</label>
+          <span class="badge badge-low">Low</span>
+          <span class="task-date">Due: 2026-12-28</span>
+          <div class="task-actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item completed">
+          <input type="checkbox" id="task-4" class="task-checkbox" checked>
+          <label for="task-4" class="task-title">Submit DigiSkills assignment</label>
+          <span class="badge badge-high">High</span>
+          <span class="task-date">Due: 2027-01-02</span>
+          <div class="task-actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item">
+          <input type="checkbox" id="task-5" class="task-checkbox">
+          <label for="task-5" class="task-title">Read 20 pages of a book</label>
+          <span class="badge badge-medium">Medium</span>
+          <span class="task-date">Due: 2027-01-05</span>
+          <div class="task-actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="app-footer">
+    <p>&copy; 2026 My Daily Tasks &mdash; MERN Stack Exercise 1</p>
+  </footer>
+
+</body>
+</html>
